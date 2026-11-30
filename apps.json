@@ -46,12 +46,12 @@
     "name": "Vital",
     "shortDesc": "Zdrowie i forma w jednym miejscu: dieta, trening, sen i badania.",
     "description": "Vital zbiera w jednym miejscu to, co decyduje o formie: dietę, trening, sen i wyniki badań.\n\nNa górze ocena dnia, pod nią duże kafelki modułów. Zaczynasz dzień jednym przyciskiem i od razu widzisz, co dziś do zrobienia.",
-    "versionCode": 1019,
-    "versionName": "2026.11.09-19",
-    "apkUrl": "https://github.com/XXXKX-KK/vital-pobierz/releases/download/v1019/vital.apk",
+    "versionCode": 1022,
+    "versionName": "2026.11.30-22",
+    "apkUrl": "https://github.com/XXXKX-KK/vital-pobierz/releases/download/v1022/vital.apk",
     "iconUrl": "https://raw.githubusercontent.com/XXXKX-KK/moj-sklep-katalog/main/ikony/vital.png?v=2",
     "accentColor": "#E23B5A",
-    "changelog": "Nowe tło ekranu treningu: czerwone smugi płynnie się przeplatają i ciągną w dół przy przewijaniu. Poprawka: w rozgrzewce „Więcej o tej serii” i „Pomiń rozgrzewkę” nie są już sklejone.",
+    "changelog": "Trening działa bez internetu: seria zapisuje się od razu w telefonie i wysyła na serwer w tle, gdy jest zasięg (chmurka przy serii = czeka na wysłanie). Start i zakończenie treningu też bez czekania. Aplikacja nie wylogowuje bez zasięgu.",
     "sizeMb": 27.1
   },
   {
